@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { assetUrl } from '../utils/assetUrl'
 import { ArrowRight } from 'lucide-react'
 
 export default function LogoIntro({ onEnter }) {
@@ -19,7 +20,7 @@ export default function LogoIntro({ onEnter }) {
       <div className="intro-mark">
         <span className="intro-line intro-line-one" />
         <span className="intro-line intro-line-two" />
-        <img src="/images/logo.png" alt="Lakshmi Enterprises original logo" />
+        <img src={assetUrl('images/logo.png')} alt="Lakshmi Enterprises original logo" />
         <p>Electrical Contacts & Industrial Rivets</p>
         <button type="button" onClick={enter}>
           Enter website <ArrowRight size={18} />

@@ -2,6 +2,7 @@ import { CheckCircle2 } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import ImageWithFallback from '../components/ImageWithFallback'
 import SectionHeading from '../components/SectionHeading'
+import { assetUrl } from '../utils/assetUrl'
 
 const equipment = [
   ['Vernier Calliper', 'Precision measurement'],
@@ -18,7 +19,7 @@ export default function QualityPage() {
         eyebrow="Quality assurance"
         title="Quality is built into every stage."
         text="The brochure describes a quality-management mechanism and control measures intended to meet contractual, statutory and regulatory requirements."
-        image="/images/quality-testing.jpg"
+        image={assetUrl('images/quality-testing.jpg')}
         imageAlt="Focus on quality magnifying glass"
       />
       <section className="section quality-overview">
@@ -35,7 +36,10 @@ export default function QualityPage() {
             </p>
           </div>
           <div className="quality-image">
-            <ImageWithFallback src="/images/quality-testing.jpg" alt="Focus on quality" />
+            <ImageWithFallback
+              src={assetUrl('images/quality-testing.jpg')}
+              alt="Focus on quality"
+            />
           </div>
         </div>
       </section>

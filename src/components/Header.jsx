@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
+import { assetUrl } from '../utils/assetUrl'
 
 const links = [
   ['Home', '/'],
@@ -26,7 +27,7 @@ export default function Header() {
     <header className={scrolled ? 'site-header is-scrolled' : 'site-header'}>
       <div className="container header-inner">
         <NavLink className="brand" to="/" aria-label="Lakshmi Enterprises home" onClick={() => setOpen(false)}>
-          <img src="/images/logo.png" alt="Lakshmi Enterprises original logo" />
+          <img src={assetUrl('images/logo.png')} alt="Lakshmi Enterprises original logo" />
           <span>
             <strong>LAKSHMI ENTERPRISES</strong>
             <small>Electrical Contacts & Industrial Rivets</small>

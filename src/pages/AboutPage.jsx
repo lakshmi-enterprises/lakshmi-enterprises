@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetUrl } from '../utils/assetUrl'
 import { ArrowRight, Award, Target } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import ImageWithFallback from '../components/ImageWithFallback'
@@ -11,7 +12,7 @@ export default function AboutPage() {
         eyebrow="About us"
         title="A journey shaped by tenacity and transformation."
         text="Established in 2014, Lakshmi Enterprises manufactures, supplies and exports varied rivets and electrical contacts."
-        image="/images/company-history.jpg"
+        image={assetUrl('images/company-history.jpg')}
         imageAlt="Lakshmi Enterprises company history brochure"
       />
       <section className="section about-story">
@@ -29,7 +30,10 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="story-image">
-            <ImageWithFallback src="/images/company-history.jpg" alt="Lakshmi Enterprises company brochure" />
+            <ImageWithFallback
+              src={assetUrl('images/company-history.jpg')}
+              alt="Lakshmi Enterprises company brochure"
+            />
             <span>Established<br /><strong>2014</strong></span>
           </div>
         </div>

@@ -2,6 +2,7 @@ import { Printer } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import SectionHeading from '../components/SectionHeading'
 import { specifications } from '../data/specifications'
+import { assetUrl } from '../utils/assetUrl'
 
 export default function SpecificationsPage() {
   return (
@@ -79,7 +80,7 @@ export default function SpecificationsPage() {
             </div>
             <div className="shapes-reference">
               <img
-                src="/images/shapes-and-dimensions.png"
+                src={assetUrl('images/shapes-and-dimensions.png')}
                 alt="Shapes and dimensions reference showing Flat, Radius, Spherical and Conical head sectional drawings"
               />
             </div>

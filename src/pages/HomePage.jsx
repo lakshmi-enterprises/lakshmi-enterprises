@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetUrl } from '../utils/assetUrl'
 import { ArrowRight, CheckCircle2, Clock3, ShieldCheck, Target, Users } from 'lucide-react'
 import ImageWithFallback from '../components/ImageWithFallback'
 import SectionHeading from '../components/SectionHeading'
@@ -39,7 +40,7 @@ export default function HomePage() {
           <div className="home-hero-media">
             <div className="hero-media-accent" />
             <ImageWithFallback
-              src="/images/new-rivets-hero.png"
+              src={assetUrl('images/new-rivets-hero.png')}
               alt="Bimetal rivets supplied by Lakshmi Enterprises"
             />
             <div className="hero-media-label">

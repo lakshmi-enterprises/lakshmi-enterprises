@@ -28,7 +28,20 @@ npm run build
 npm run preview
 ```
 
-## GitHub and Vercel
+## GitHub Pages
+
+The Vite base path is set to `/lakmi-enterprises/`, matching the repository name.
+The included workflow builds the site and deploys `docs` to GitHub Pages.
+
+1. Push the `main` branch to GitHub.
+2. In **Settings → Pages**, select **GitHub Actions** as the source.
+3. Open the **Actions** tab and run the **Deploy GitHub Pages** workflow if needed.
+
+The published site will be available at:
+
+`https://<your-github-username>.github.io/lakmi-enterprises/`
+
+## Vercel
 
 1. Initialize and push the repository:
 

@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom'
+import { assetUrl } from '../utils/assetUrl'
 
 export default function Footer() {
   return (
     <footer>
       <div className="container footer-grid">
         <div>
-          <img src="/images/logo.png" alt="Lakshmi Enterprises original logo" />
+          <img src={assetUrl('images/logo.png')} alt="Lakshmi Enterprises original logo" />
           <p>Precision electrical contacts and industrial rivets for customer-specific requirements.</p>
         </div>
         <div>

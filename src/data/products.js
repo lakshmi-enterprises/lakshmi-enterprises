@@ -1,7 +1,9 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export const products = [
   {
     name: 'Bimetal Rivets',
-    image: '/images/bimetal-rivets.jpg',
+    image: assetUrl('images/bimetal-rivets.jpg'),
     category: 'Industrial rivets',
     alt: 'Bimetal rivets with copper and silver contact surfaces',
     description:
@@ -10,7 +12,7 @@ export const products = [
   },
   {
     name: 'Tri-Metal Rivets',
-    image: '/images/tri-metal-rivets.jpg',
+    image: assetUrl('images/tri-metal-rivets.jpg'),
     category: 'Industrial rivets',
     alt: 'Tri-metal rivets with silver and copper contact surfaces',
     description:
@@ -19,7 +21,7 @@ export const products = [
   },
   {
     name: 'Copper Rivets',
-    image: '/images/copper-rivets.jpg',
+    image: assetUrl('images/copper-rivets.jpg'),
     category: 'Industrial rivets',
     alt: 'Copper rivets with round heads and cylindrical shanks',
     description:
@@ -28,7 +30,7 @@ export const products = [
   },
   {
     name: 'Electrical Contact Rivets',
-    image: '/images/electrical-contact-rivets.jpg',
+    image: assetUrl('images/electrical-contact-rivets.jpg'),
     category: 'Electrical contacts',
     alt: 'Assortment of small copper and silver electrical contact components',
     description:
@@ -37,7 +39,7 @@ export const products = [
   },
   {
     name: 'Flat Head Contacts',
-    image: '/images/flat-head-contacts.jpg',
+    image: assetUrl('images/flat-head-contacts.jpg'),
     category: 'Contact shapes',
     alt: 'Flat head electrical contact components',
     description:
@@ -46,7 +48,7 @@ export const products = [
   },
   {
     name: 'Radius Head Contacts',
-    image: '/images/radius-head-contacts.jpg',
+    image: assetUrl('images/radius-head-contacts.jpg'),
     category: 'Contact shapes',
     alt: 'Radius contact dimensional drawing',
     description:
@@ -55,7 +57,7 @@ export const products = [
   },
   {
     name: 'Spherical Head Contacts',
-    image: '/images/spherical-head-shape.png',
+    image: assetUrl('images/spherical-head-shape.png'),
     category: 'Contact shapes',
     alt: 'Spherical head contact shape reference',
     description:
@@ -64,7 +66,7 @@ export const products = [
   },
   {
     name: 'Conical Head Contacts',
-    image: '/images/conical-head-shape.png',
+    image: assetUrl('images/conical-head-shape.png'),
     category: 'Contact shapes',
     alt: 'Conical head contact shape reference',
     description:
