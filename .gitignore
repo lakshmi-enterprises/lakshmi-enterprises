@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.*
+.DS_Store
+*.local
+extract_assets.py
+public/images/*/page-*.png
